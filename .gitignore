@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vscode/
+*.docx
+*.log
+npm-debug.log*
